@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            background: linear gradient (blueviolet cornsilk crimson skyblue);
+            border-radius: 30px;
+            padding: 30px;
+            color: whitesmoke;
+            font-size: 30px;
+            background-size: 200% 200%;
+            animation: wave 5s ease infinite, morph 3s ease-in-out infinite;
+        }
+
+        @keyframes morph {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <p>para1</p>
+        <p>para2</p>
+        <p>para3</p>
+        <p>para4</p>
+        <p>para5</p>
+        <p>para6</p>
+        <p>para7</p>
+        <p>para8</p>
+        <p>para9</p>
+    </div>
+</body>
+
+</html>
